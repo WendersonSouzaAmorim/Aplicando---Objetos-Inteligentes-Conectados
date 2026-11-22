@@ -86,7 +86,7 @@ Nos testes de acionamento, foram obtidos tempos médios aproximados de 1,00 segu
 
 O vídeo apresenta o desenvolvimento e o funcionamento do projeto, incluindo a arquitetura utilizada, o firmware, a comunicação MQTT, a visualização da telemetria no Node-RED e os testes de acionamento dos dispositivos.
 
-Link do vídeo: IREI COLOCAR O LINK AKI
+Link do vídeo: https://www.youtube.com/watch?v=OqfBIeQtX-0
 
 ## Referências
 
